@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etch A Sketch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="toolbar">
+        <div class="tool-section">
+            <button class="paint" id="black-color"></button>
+            <button class="paint" id="blue-color"></button>
+            <button class="paint" id="red-color"></button>
+            <button class="paint" id="rainbow-color"></button>
+            <button id="eraser"></button>
+        </div>
+
+        <div class="tool-section">
+            <button id="decrease"></button>
+            <input type="range" name="" id="resolution-slider">
+            <button id="increase"></button>
+            <input type="number" name="" id="resolution-value">
+        </div>
+        <button id="reset"></button>
+    </div>
+    <div class="container">
+        <div class="knob"></div>
+        <div class="content">
+            <div class="title"></div>
+            <div class="canvas"></div>
+        </div>
+        <div class="knob"></div>
+    </div>
+</body>
+</html>
