@@ -1,5 +1,6 @@
 :root {
     --primary: #880707;
+    --primary-light: #ca5050;
     --secondary: #CACBCD;
     --secondary-dark: #2F323A;
     --accent: #FFBF00;
@@ -7,4 +8,49 @@
 
 body {
     background-color: var(--secondary-dark);
+    margin: 0;
+}
+
+/* toolbar */
+
+.toolbar {
+    background-color: var(--primary);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+    align-items: center;
+    gap: 20px;
+}
+
+button {
+    /* display: flex; */
+}
+
+.toolbar button {
+    border-radius: 100%;
+    aspect-ratio: 1/1;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+/* paint section in toolbar */
+.paint {
+    width: 30px;
+    height: 30px;
+}
+#black-color {
+    background-color: black;
+}
+#blue-color {
+    background-color: blue;
+}
+#red-color {
+    background-color: red;
+}
+#rainbow-color {
+    background: radial-gradient(circle, white 0%, rgba(0, 0, 0, 0) 70%), conic-gradient(red 0deg, orange 60deg, green 120deg, blue 185deg, indigo 240deg, violet 300deg, red 360deg);
+    /* background: radial-gradient(circle, white 0%, transparent 60%); */
 }
