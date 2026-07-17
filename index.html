@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style.css">
 
     <!-- google fonts -->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=add,ink_eraser,remove" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=add,ink_eraser,refresh,remove" />
 
     <style>
         .material-symbols-outlined {
@@ -37,15 +37,19 @@
             <button id="increase"><span class="material-symbols-outlined">add</span></button>
             <input type="number" name="" id="resolution-value">
         </div>
-        <button id="reset">Reset</button>
+        <button id="reset"><span class="material-symbols-outlined">refresh</span></button>
     </div>
     <div class="container">
-        <div class="knob"></div>
+        <div class="l"><div class="knob"></div></div>
         <div class="content">
-            <div class="title"></div>
+            <div class="title">
+                <div class="ltext">MAGIC</div>
+                <div class="ctext">Etch A Sketch</div>
+                <div class="rtext">SCREEN</div>
+            </div>
             <div class="canvas"></div>
         </div>
-        <div class="knob"></div>
+        <div class="l"><div class="knob"></div></div>
     </div>
 </body>
 </html>
