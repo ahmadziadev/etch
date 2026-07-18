@@ -48,29 +48,5 @@
             <div class="knob right-knob"></div>
         </div>
     </div>
-        <script>
-            (function(){
-                const container = document.querySelector('.container');
-                const parent = container.parentElement;
-                if (!container || !parent) return;
-
-                function sizeContainer(){
-                    const pw = parent.clientWidth;
-                    const ph = parent.clientHeight;
-                    const size = Math.floor(Math.min(pw, ph) * 0.9);
-                    container.style.width = size + 'px';
-                    container.style.height = size + 'px';
-                }
-
-                // Observe changes to the parent size
-                if (window.ResizeObserver) {
-                    const ro = new ResizeObserver(sizeContainer);
-                    ro.observe(parent);
-                }
-
-                window.addEventListener('load', sizeContainer);
-                window.addEventListener('resize', sizeContainer);
-            })();
-        </script>
 </body>
 </html>
