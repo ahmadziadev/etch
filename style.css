@@ -85,15 +85,16 @@ button:hover {
 }
 .container {
     display: grid;
-    width: min(90cqw, 90cqh);
+    width: min(80cqw, 80cqh);
     aspect-ratio: 1 / 1;
     max-width: 100%;
     max-height: 100%;
-    /* box-sizing: border-box; */
-    grid-template-columns: 1fr 5fr 1fr;
+    box-sizing: border-box;
+    grid-template-columns: 1fr 6fr 1fr;
     grid-template-rows: 1fr auto 1fr;
     background-color: var(--primary);
     border-radius: 10%;
+    padding: 20px;
 }
 .text {
     grid-row: 1;
@@ -106,6 +107,8 @@ button:hover {
     aspect-ratio: 1 / 1;
     border-radius: 8%;
     width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
     /* margin: 20px; */
 }
 .knob {
