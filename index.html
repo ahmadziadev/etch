@@ -39,19 +39,38 @@
         </div>
         <button id="reset"><span class="material-symbols-outlined">refresh</span></button>
     </div>
-    <div class="container">
-        <div class="device">
-            <div class="l"><div class="knob"></div></div>
-            <div class="content">
-                <div class="title">
-                    <div class="ltext">MAGIC</div>
-                    <div class="ctext">Etch A Sketch</div>
-                    <div class="rtext">SCREEN</div>
-                </div>
-                <div class="canvas"></div>
-            </div>
-            <div class="l"><div class="knob"></div></div>
+
+    <div class="wrapper">
+        <div class="container">
+            <div class="text"><span class="magic">MAGIC</span><span class="center-text">Etch A Sketch</span><span class="screen">SCREEN</span></div>
+            <div class="canvas"></div>
+            <div class="knob left-knob"></div>
+            <div class="knob right-knob"></div>
         </div>
     </div>
+        <script>
+            (function(){
+                const container = document.querySelector('.container');
+                const parent = container.parentElement;
+                if (!container || !parent) return;
+
+                function sizeContainer(){
+                    const pw = parent.clientWidth;
+                    const ph = parent.clientHeight;
+                    const size = Math.floor(Math.min(pw, ph) * 0.9);
+                    container.style.width = size + 'px';
+                    container.style.height = size + 'px';
+                }
+
+                // Observe changes to the parent size
+                if (window.ResizeObserver) {
+                    const ro = new ResizeObserver(sizeContainer);
+                    ro.observe(parent);
+                }
+
+                window.addEventListener('load', sizeContainer);
+                window.addEventListener('resize', sizeContainer);
+            })();
+        </script>
 </body>
 </html>
