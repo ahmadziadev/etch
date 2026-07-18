@@ -89,16 +89,32 @@ button:hover {
     aspect-ratio: 1 / 1;
     max-width: 100%;
     max-height: 100%;
+    padding: 0px 20px 20px 20px;
     box-sizing: border-box;
     grid-template-columns: 1fr 6fr 1fr;
     grid-template-rows: 1fr auto 1fr;
     background-color: var(--primary);
     border-radius: 10%;
-    padding: 20px;
 }
 .text {
     grid-row: 1;
     grid-column: 2 / 3;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    color: var(--accent);
+}
+.magic, 
+.screen {
+    font-family: sans-serif;
+    font-style: oblique;
+    font-size: medium;
+    font-weight: bold;
+}
+.center-text {
+    font-family: "Minuet W01 Bold", sans-serif;
+    font-size: xx-large;
 }
 .canvas {
     grid-column: 2 / 3;
