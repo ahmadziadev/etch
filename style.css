@@ -1,6 +1,6 @@
 :root {
     --primary: #af101a;
-    --primary-light: #ca5050;
+    --primary-light: #860404;
     --secondary: #CACBCD;
     --secondary-dark: #2F323A;
     --accent: #FFBF00;
@@ -26,18 +26,20 @@ body {
     gap: 20px;
 }
 .tool-section {
+    background-color: var(--primary-light);
+    padding: 10px;
+    border-radius: 20px;
     display: flex;
-    gap: 5px;
+    gap: 8px;
     flex-wrap: wrap;
     justify-content: center;
+    align-items: center;
 }
 
-button {
-}
 
 .toolbar button {
     border-radius: 100%;
-    /* aspect-ratio: 1/1; */
+    aspect-ratio: 1/1;
 }
 
 button:hover {
@@ -46,7 +48,14 @@ button:hover {
 
 /* paint section in toolbar */
 .paint {
-    aspect-ratio: 1 / 1;
+    padding: 0px;
+    width: 24px;
+    height: 24px;
+    border: solid 2px white;
+    box-sizing: content-box;
+}
+.paint:hover {
+    border-color: var(--accent);
 }
 #black-color {
     background-color: black;
@@ -66,7 +75,7 @@ button:hover {
 #decrease,
 #reset,
 #eraser {
-    padding: 0px;
+    padding: 4px;
     border: none;
     display: flex;
     align-items: center;
@@ -91,7 +100,7 @@ button:hover {
     max-height: 100%;
     padding: 0px 20px 20px 20px;
     box-sizing: border-box;
-    grid-template-columns: 1fr 6fr 1fr;
+    grid-template-columns: 1fr 8fr 1fr;
     grid-template-rows: 1fr auto 1fr;
     background-color: var(--primary);
     border-radius: 10%;
@@ -109,12 +118,14 @@ button:hover {
 .screen {
     font-family: sans-serif;
     font-style: oblique;
-    font-size: medium;
+    font-size: 1rem;
     font-weight: bold;
+    text-align: center;
 }
 .center-text {
     font-family: "Minuet W01 Bold", sans-serif;
-    font-size: xx-large;
+    font-size: 2rem;
+    text-align: center;
 }
 .canvas {
     grid-column: 2 / 3;
