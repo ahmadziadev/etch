@@ -47,8 +47,45 @@ function init() {
 
 let color = "black";
 grid.addEventListener("mouseover", (e) => {
-    e.target.style.backgroundColor = color;
+    if (color == "random") {
+        const r = Math.floor(Math.random() * 256);
+        const g = Math.floor(Math.random() * 256);
+        const b = Math.floor(Math.random() * 256);
+        e.target.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
+        e.target.style.opacity = 1.0;
+    }
+    else {
+        if (e.target.style.backgroundColor == color) {
+            e.target.style.opacity = Number(e.target.style.opacity) + 0.2;
+        }
+        else e.target.style.opacity = 0.6;
+        e.target.style.backgroundColor = color;
+    }
 });
 
 let resetBtn = document.querySelector("#reset");
 resetBtn.addEventListener("click", init);
+
+let colorBtns = document.querySelectorAll(".paint");
+let eraserBtn = document.querySelector("#eraser");
+colorBtns.forEach((colorBtn) => {
+    colorBtn.addEventListener("click", () => {
+        colorBtns.forEach((colorBtn) => colorBtn.style.borderWidth = "2px")
+        colorBtn.style.borderWidth = "8px";
+        switch (colorBtn.getAttribute("id")) {
+            case "black-color":
+                color = "black";
+                break;
+
+            case "blue-color":
+                color = "blue";
+                break;
+            case "red-color":
+                color = "red";
+                break;
+            default:
+                color = "random";
+                break;
+        }
+    })
+})

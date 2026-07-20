@@ -88,7 +88,7 @@ label {
 #red-color {
     background-color: red;
 }
-#rainbow-color {
+#random-color {
     background: radial-gradient(circle, white 0%, rgba(0, 0, 0, 0) 70%), conic-gradient(red 0deg, orange 60deg, green 120deg, blue 185deg, indigo 240deg, violet 300deg, red 360deg);
     /* background: radial-gradient(circle, white 0%, transparent 60%); */
 }
