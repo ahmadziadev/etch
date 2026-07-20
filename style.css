@@ -64,6 +64,7 @@ button:hover {
     border-radius: 10px;
 }
 
+
 label {
     display: block;
     font-family: "Plus Jakarta Sans", sans-serif;
@@ -190,4 +191,10 @@ label {
     margin: 20px;
     background-color: red;
     padding: 20px;
+}
+
+
+/* behaviours */
+.toolbar:has(#resolution-value:invalid) + .wrapper .canvas .error-message {
+    display: block;
 }
