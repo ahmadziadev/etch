@@ -54,6 +54,9 @@ grid.addEventListener("mouseover", (e) => {
         e.target.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
         e.target.style.opacity = 1.0;
     }
+    else if (color == "erase") {
+        e.target.style.backgroundColor = "";
+    }
     else {
         if (e.target.style.backgroundColor == color) {
             e.target.style.opacity = Number(e.target.style.opacity) + 0.2;
@@ -72,6 +75,7 @@ colorBtns.forEach((colorBtn) => {
     colorBtn.addEventListener("click", () => {
         colorBtns.forEach((colorBtn) => colorBtn.style.borderWidth = "2px")
         colorBtn.style.borderWidth = "8px";
+        grid.style.cursor = "crosshair";
         switch (colorBtn.getAttribute("id")) {
             case "black-color":
                 color = "black";
@@ -89,3 +93,11 @@ colorBtns.forEach((colorBtn) => {
         }
     })
 })
+
+eraserBtn.addEventListener("click", () => {
+    color = "erase";
+    grid.style.cursor = 'url("/assets/eraser.cur"), auto';
+    colorBtns.forEach((element) => {
+        element.style.borderWidth = "2px";
+    })
+});

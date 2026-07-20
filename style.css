@@ -200,7 +200,9 @@ label {
     width: 100%;
     height: 100%;
     flex-direction: column;
+    cursor: crosshair;
 }
+
 .row {
     flex: 1;
     display: flex;
