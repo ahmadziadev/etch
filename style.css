@@ -46,11 +46,6 @@ button:hover {
     cursor: pointer;
 }
 
-.resolution-section {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
 
 #resolution-value {
     border: none;
