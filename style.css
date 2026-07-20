@@ -46,6 +46,32 @@ button:hover {
     cursor: pointer;
 }
 
+.resolution-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#resolution-value {
+    border: none;
+    /* width: 100%; */
+    padding: 10px 0px;
+    /* margin: 5px; */
+    background-color: #5f050b;
+    color: white;
+    text-align: center;
+    font-size: 1em;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    color: white;
+    font-weight: bold;
+}
+
+
 /* paint section in toolbar */
 .paint {
     padding: 0px;
@@ -75,6 +101,7 @@ button:hover {
 #decrease,
 #reset,
 #eraser {
+    aspect-ratio: 1 / 1;
     padding: 4px;
     border: none;
     display: flex;
@@ -123,11 +150,14 @@ button:hover {
     text-align: center;
 }
 .center-text {
-    font-family: "Minuet W01 Bold", sans-serif;
+    font-family: "MinuetW01-Bold", cursive;
     font-size: 2rem;
     text-align: center;
 }
 .canvas {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     grid-column: 2 / 3;
     grid-row: 2;
     background-color: var(--secondary);
@@ -141,6 +171,7 @@ button:hover {
 .knob {
     aspect-ratio: 1 /1;
     background-color: white;
+    min-width: 0px;
     width: 100%;
     border-radius: 100%;
 }
@@ -151,4 +182,12 @@ button:hover {
 .right-knob {
     grid-column: 3 / 4;
     grid-row: 3 / 4;
+}
+.error-message {
+    display: none;
+    font-family: "VT323", monospace;
+    font-size: 2em;
+    margin: 20px;
+    background-color: red;
+    padding: 20px;
 }

@@ -8,6 +8,9 @@
 
     <!-- google fonts -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=add,ink_eraser,refresh,remove" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
 
     <style>
         .material-symbols-outlined {
@@ -20,7 +23,9 @@
     </style>
 
     <!-- other font  -->
-    <link href="https://db.onlinewebfonts.com/c/2db3e411ce6419613cc48aeba29195ad?family=Minuet+W01+Bold" rel="stylesheet"> 
+     <script src="https://c.webfontfree.com/c.js?f=MinuetW01-Bold" type="text/javascript"></script>
+
+    <script src="script.js" defer></script>
 
 </head>
 <body>
@@ -35,10 +40,13 @@
         </div>
 
         <div class="tool-section">
-            <button id="decrease"><span class="material-symbols-outlined">remove</span></button>
-            <input type="range" name="" id="resolution-slider">
-            <button id="increase"><span class="material-symbols-outlined">add</span></button>
-            <input type="number" name="" id="resolution-value">
+            <label for="resolution-value">Grid Resolution</label>
+            <div class="resolution-section">
+                <button id="decrease"><span class="material-symbols-outlined">remove</span></button>
+                <input type="range" min="1" max="100" id="resolution-slider">
+                <button id="increase"><span class="material-symbols-outlined">add</span></button>
+                <input type="number" min="1" max="100" value="50" name="" id="resolution-value">
+            </div>
         </div>
         <button id="reset"><span class="material-symbols-outlined">refresh</span></button>
     </div>
@@ -46,7 +54,11 @@
     <div class="wrapper">
         <div class="container">
             <div class="text"><div class="magic">MAGIC</div><div class="center-text">Etch A Sketch</div><div class="screen">SCREEN</div></div>
-            <div class="canvas"></div>
+            <div class="canvas">
+                <div class="error-message">
+                    Invalid Resolution: Enter Integer 1 - 100
+                </div>
+            </div>
             <div class="knob left-knob"></div>
             <div class="knob right-knob"></div>
         </div>
